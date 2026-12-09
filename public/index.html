@@ -3,28 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glimpse — Your Google Photos as your Mac wallpaper</title>
-  <meta name="description" content="Glimpse is a free macOS menu bar app that turns the photos you pick from Google Photos into your desktop wallpaper, and changes them on your schedule.">
-  <meta name="theme-color" content="#f6efe6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
-  <meta property="og:title" content="Glimpse — Your Google Photos as your Mac wallpaper">
-  <meta property="og:description" content="A free menu bar app that rotates your Mac wallpaper through photos you pick from Google Photos.">
-  <meta property="og:image" content="/assets/desktop.jpg">
+  <title>Glimpse — Google Photos Wallpaper App for Mac (macOS)</title>
+  <meta name="description" content="Glimpse is a free macOS app for Google Photos: it sets your Mac wallpaper from photos you pick in Google Photos and changes it automatically. Private, offline, menu bar only.">
+  <link rel="canonical" href="https://glimpse-macos-app.dev/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f6f7fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11121f" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Glimpse">
+  <meta property="og:url" content="https://glimpse-macos-app.dev/">
+  <meta property="og:title" content="Glimpse — Google Photos Wallpaper App for Mac (macOS)">
+  <meta property="og:description" content="Use Google Photos as your Mac wallpaper. A free macOS menu bar app that rotates your desktop wallpaper through photos you pick.">
+  <meta property="og:image" content="https://glimpse-macos-app.dev/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A Mac desktop with a Google Photos picture as the wallpaper, set by Glimpse">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Glimpse — Google Photos Wallpaper App for Mac (macOS)">
+  <meta name="twitter:description" content="Use Google Photos as your Mac wallpaper. Free, private, menu bar only.">
+  <meta name="twitter:image" content="https://glimpse-macos-app.dev/assets/og-image.jpg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" title="LLM-readable summary" href="/llms.txt">
   <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Glimpse",
+    "alternateName": [
+      "Glimpse for Mac",
+      "Glimpse – Google Photos wallpaper for Mac"
+    ],
+    "description": "A free macOS menu bar app that sets your Mac wallpaper from photos you pick in Google Photos and rotates them automatically.",
+    "applicationCategory": "UtilitiesApplication",
+    "applicationSubCategory": "Wallpaper",
+    "operatingSystem": "macOS 14 or later",
+    "url": "https://glimpse-macos-app.dev/",
+    "downloadUrl": "https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg",
+    "image": "https://glimpse-macos-app.dev/assets/logo.png",
+    "screenshot": [
+      "https://glimpse-macos-app.dev/assets/desktop.jpg",
+      "https://glimpse-macos-app.dev/assets/menu.png",
+      "https://glimpse-macos-app.dev/assets/choose-photos.jpg"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Use Google Photos as your Mac desktop wallpaper",
+      "Automatic wallpaper rotation from 1 minute to 7 days",
+      "Works on every display and every Space",
+      "Works offline with photos saved on your Mac",
+      "Read-only access to the photos you pick",
+      "Menu bar app with no Dock icon",
+      "No ads, analytics or tracking"
+    ],
+    "keywords": "Google Photos Mac app, Google Photos wallpaper, macOS wallpaper, Mac wallpaper changer, wallpaper rotation, menu bar app",
+    "privacyPolicy": "https://glimpse-macos-app.dev/privacy",
+    "termsOfService": "https://glimpse-macos-app.dev/terms"
+  }
+  </script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Glimpse",
+    "url": "https://glimpse-macos-app.dev/"
+  }
+  </script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is there a Google Photos app for Mac?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Google doesn't make a Google Photos app for macOS. Glimpse is a free Mac app that connects to your Google Photos account and shows the photos you pick as your desktop wallpaper. It is made by an independent developer and is not affiliated with Google."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I use Google Photos as my Mac wallpaper?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Download Glimpse, open it from the menu bar, and choose Sign in with Google. Pick photos in Google's photo picker, then choose how often the wallpaper should change. Glimpse sets your picked photos as your macOS wallpaper on every display and every Space."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can my Mac wallpaper change automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Glimpse rotates your macOS wallpaper at the interval you choose, from every minute to every 7 days. Each change shows a random photo from your picks, never the one already on screen. You can also pause it or skip to the next photo from the menu bar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Glimpse free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Glimpse is free, with no ads, no analytics and no tracking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Glimpse upload or change my Google Photos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Glimpse has read-only access to the photos you pick and cannot see the rest of your library. It never uploads, changes or deletes anything. Your photos are saved only on your Mac."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Macs does Glimpse support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Glimpse runs on macOS 14 Sonoma or later, on both Apple silicon and Intel Macs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work offline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Glimpse saves copies of the photos you pick on your Mac, so your wallpaper keeps rotating without an internet connection."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Glimpse home">
+      <a class="brand" href="/" aria-label="Glimpse home">
         <img src="/assets/logo.png" alt="" width="32" height="32">
         <span>Glimpse</span>
       </a>
       <nav aria-label="Sections">
         <a href="#how">How it works</a>
         <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <a class="btn btn-small" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">Download</a>
     </div>
@@ -35,8 +160,9 @@
     <section class="hero">
       <div class="wrap hero-copy">
         <img class="hero-logo" src="/assets/logo.png" alt="Glimpse logo" width="96" height="96">
-        <h1>Your favorite moments,<br>on your desktop.</h1>
-        <p class="lede">Glimpse is a free Mac menu bar app that turns the photos you pick from Google&nbsp;Photos into your wallpaper, and swaps in a new one on your schedule.</p>
+        <p class="eyebrow">Google Photos wallpaper app for macOS</p>
+        <h1>Your Google Photos,<br>as your Mac wallpaper.</h1>
+        <p class="lede">Glimpse is a free macOS app for Google&nbsp;Photos. Pick your favorite photos, and Glimpse sets them as your desktop wallpaper and changes it automatically on your schedule.</p>
         <div class="cta">
           <a class="btn" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
@@ -50,9 +176,9 @@
       <div class="wrap">
         <figure class="mac" aria-label="Glimpse running on a Mac desktop">
           <div class="screen">
-            <img class="wallpaper" src="/assets/desktop.jpg" alt="A Mac desktop whose wallpaper is a photo of a dog digging in the sand at the beach" width="2000" height="1247" fetchpriority="high">
+            <img class="wallpaper" src="/assets/desktop.jpg" alt="A macOS desktop wallpaper set from Google Photos by Glimpse: a dog digging in the sand at the beach" width="2000" height="1247" fetchpriority="high">
           </div>
-          <img class="menu-shot" src="/assets/menu.png" alt="The Glimpse menu: next change at 12:02, 4 photos selected, Choose Google Photos images, Change every, Pause, Next photo, Start at login, Turn off" width="636" height="544">
+          <img class="menu-shot" src="/assets/menu.png" alt="The Glimpse menu bar menu on macOS: next change at 12:02, 4 photos selected, Choose Google Photos images, Change every, Pause, Next photo, Start at login, Turn off" width="636" height="544">
           <div class="stand" aria-hidden="true"></div>
         </figure>
       </div>
@@ -62,7 +188,7 @@
     <section id="how" class="section">
       <div class="wrap">
         <p class="eyebrow">How it works</p>
-        <h2>Three steps, then it just runs.</h2>
+        <h2>Set Google Photos as your Mac wallpaper in three steps.</h2>
         <ol class="steps">
           <li>
             <span class="num">1</span>
@@ -88,7 +214,7 @@
       <div class="wrap split">
         <div class="split-copy">
           <p class="eyebrow">Choose photos</p>
-          <h2>Your picks, in one place.</h2>
+          <h2>A macOS wallpaper changer for your own photos.</h2>
           <p>Open <strong>Choose Google Photos images…</strong> from the menu bar to see everything you've picked. Add more from Google Photos, or remove the ones you're done with.</p>
           <ul class="checks">
             <li>Lives in the menu bar, with no Dock icon</li>
@@ -99,7 +225,7 @@
           </ul>
         </div>
         <figure class="shot">
-          <img src="/assets/choose-photos.jpg" alt="The Glimpse Choose photos window showing four dog photos and an Add from Google Photos button" width="1472" height="1148" loading="lazy">
+          <img src="/assets/choose-photos.jpg" alt="The Glimpse Choose photos window on Mac, with photos picked from Google Photos and an Add from Google Photos button" width="1472" height="1148" loading="lazy">
         </figure>
       </div>
     </section>
@@ -133,7 +259,7 @@
     <section id="install" class="section section-alt">
       <div class="wrap narrow">
         <p class="eyebrow">Install</p>
-        <h2>Get Glimpse.</h2>
+        <h2>Download Glimpse for Mac.</h2>
         <p>Glimpse runs on macOS 14 (Sonoma) or later, on Apple silicon and Intel Macs.</p>
         <div class="cta cta-left">
           <a class="btn" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">Download .dmg</a>
@@ -146,6 +272,43 @@
           <li>Glimpse appears in the menu bar. You only need to do this once.</li>
         </ol>
         <p class="note">Comfortable with Terminal? Skip steps 2–3 by running <code>xattr -dr com.apple.quarantine /Applications/Glimpse.app</code> once after copying the app. After an update, if macOS asks to let Glimpse use its saved sign-in in your Keychain, choose <strong>Always Allow</strong>.</p>
+      </div>
+    </section>
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions about Google Photos on Mac</h2>
+        <div class="faq">
+          <details>
+            <summary><h3>Is there a Google Photos app for Mac?</h3></summary>
+            <p>Google doesn&#x27;t make a Google Photos app for macOS. Glimpse is a free Mac app that connects to your Google Photos account and shows the photos you pick as your desktop wallpaper. It is made by an independent developer and is not affiliated with Google.</p>
+          </details>
+          <details>
+            <summary><h3>How do I use Google Photos as my Mac wallpaper?</h3></summary>
+            <p>Download Glimpse, open it from the menu bar, and choose Sign in with Google. Pick photos in Google&#x27;s photo picker, then choose how often the wallpaper should change. Glimpse sets your picked photos as your macOS wallpaper on every display and every Space.</p>
+          </details>
+          <details>
+            <summary><h3>Can my Mac wallpaper change automatically?</h3></summary>
+            <p>Yes. Glimpse rotates your macOS wallpaper at the interval you choose, from every minute to every 7 days. Each change shows a random photo from your picks, never the one already on screen. You can also pause it or skip to the next photo from the menu bar.</p>
+          </details>
+          <details>
+            <summary><h3>Is Glimpse free?</h3></summary>
+            <p>Yes. Glimpse is free, with no ads, no analytics and no tracking.</p>
+          </details>
+          <details>
+            <summary><h3>Does Glimpse upload or change my Google Photos?</h3></summary>
+            <p>No. Glimpse has read-only access to the photos you pick and cannot see the rest of your library. It never uploads, changes or deletes anything. Your photos are saved only on your Mac.</p>
+          </details>
+          <details>
+            <summary><h3>Which Macs does Glimpse support?</h3></summary>
+            <p>Glimpse runs on macOS 14 Sonoma or later, on both Apple silicon and Intel Macs.</p>
+          </details>
+          <details>
+            <summary><h3>Does it work offline?</h3></summary>
+            <p>Yes. Glimpse saves copies of the photos you pick on your Mac, so your wallpaper keeps rotating without an internet connection.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>

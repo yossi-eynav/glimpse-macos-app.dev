@@ -13,6 +13,9 @@ public/            ← everything that gets deployed
   assets/          logo + optimized screenshots
   _redirects       /privacy-policy, /terms-of-service aliases; /download → latest .dmg
   _headers         security + cache headers
+  robots.txt       allows search engines and AI crawlers; points to the sitemap
+  sitemap.xml      page list for search engines
+  llms.txt         plain-text summary for AI agents (llmstxt.org)
 images/            original screenshots (not deployed)
 wrangler.jsonc     Cloudflare Workers static-assets config
 ```
@@ -42,3 +45,12 @@ update `public/privacy.html` and `public/terms.html` too, including the "Last up
 ## Credits
 
 <a href="https://www.flaticon.com/free-icons/image-comics" title="Image Comics icons">Image Comics icons created by Design Circle - Flaticon</a>
+
+## SEO
+
+The site assumes it lives at `https://glimpse-macos-app.dev`. If the domain changes, update it in
+`public/index.html` (canonical, Open Graph, JSON-LD), `public/privacy.html`, `public/terms.html`,
+`public/sitemap.xml`, `public/robots.txt` and `public/llms.txt`.
+
+After the first deploy, add the site in [Google Search Console](https://search.google.com/search-console)
+and [Bing Webmaster Tools](https://www.bing.com/webmasters), and submit `/sitemap.xml`.
