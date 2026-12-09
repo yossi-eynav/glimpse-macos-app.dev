@@ -6,10 +6,12 @@ Plain static HTML and CSS. There's no build step.
 
 ```
 public/            ← everything that gets deployed
-  index.html       one-pager: hero, how it works, install, Privacy Policy (#privacy), Terms (#terms)
+  index.html       one-pager: hero, how it works, install
+  privacy.html     Privacy Policy  → served at /privacy
+  terms.html       Terms of Service → served at /terms
   styles.css
   assets/          logo + optimized screenshots
-  _redirects       /privacy, /terms → page anchors; /download → latest .dmg
+  _redirects       /privacy-policy, /terms-of-service aliases; /download → latest .dmg
   _headers         security + cache headers
 images/            original screenshots (not deployed)
 wrangler.jsonc     Cloudflare Workers static-assets config
@@ -35,7 +37,7 @@ Every push to `main` redeploys the site.
 ## Updating the legal text
 
 The Privacy Policy and Terms are copied from `PRIVACY.md` and `TERMS.md` in the app repo. If you change those files,
-update the matching sections in `public/index.html` too, including the "Last updated" date.
+update `public/privacy.html` and `public/terms.html` too, including the "Last updated" date.
 
 ## Credits
 

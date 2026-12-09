@@ -269,3 +269,5 @@ h3 { font-size: 1.15rem; font-weight: 650; letter-spacing: -0.01em; }
 .credits { width: 100%; margin: 0; color: var(--muted); font-size: 0.85rem; }
 .credits span { font-weight: 650; color: var(--ink); margin-right: 6px; }
 .credits a { color: var(--accent); }
+
+.legal h1 { font-size: clamp(2rem, 4.5vw, 3rem); }

@@ -1,5 +1,3 @@
-/privacy  /#privacy  301
-/privacy-policy  /#privacy  301
-/terms  /#terms  301
-/terms-of-service  /#terms  301
+/privacy-policy  /privacy  301
+/terms-of-service  /terms  301
 /download  https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg  302
