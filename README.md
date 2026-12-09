@@ -1,0 +1,42 @@
+# glimpse-macos-app.dev
+
+The one-page website for **Glimpse**, a macOS menu bar app that sets your wallpaper from photos you pick in Google Photos.
+
+Plain static HTML and CSS. There's no build step.
+
+```
+public/            ← everything that gets deployed
+  index.html       one-pager: hero, how it works, install, Privacy Policy (#privacy), Terms (#terms)
+  styles.css
+  assets/          logo + optimized screenshots
+  _redirects       /privacy, /terms → page anchors; /download → latest .dmg
+  _headers         security + cache headers
+images/            original screenshots (not deployed)
+wrangler.jsonc     Cloudflare Workers static-assets config
+```
+
+## Preview locally
+
+```sh
+python3 -m http.server -d public 8000   # or: npx wrangler dev
+```
+
+## Deploy on Cloudflare
+
+**Option A, Workers (recommended):** in the Cloudflare dashboard, go to **Workers & Pages → Create → Import a repository**
+and pick this GitHub repo. Leave the build command empty and use `npx wrangler deploy` as the deploy command.
+It reads `wrangler.jsonc`, which serves `./public`.
+
+**Option B, Pages:** go to **Workers & Pages → Create → Pages → Connect to Git**, set the framework preset to *None*,
+leave the build command empty, and set the build output directory to `public`.
+
+Every push to `main` redeploys the site.
+
+## Updating the legal text
+
+The Privacy Policy and Terms are copied from `PRIVACY.md` and `TERMS.md` in the app repo. If you change those files,
+update the matching sections in `public/index.html` too, including the "Last updated" date.
+
+## Credits
+
+<a href="https://www.flaticon.com/free-icons/image-comics" title="Image Comics icons">Image Comics icons created by Design Circle - Flaticon</a>

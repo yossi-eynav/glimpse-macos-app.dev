@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glimpse — Your Google Photos as your Mac wallpaper</title>
+  <meta name="description" content="Glimpse is a free macOS menu bar app that turns the photos you pick from Google Photos into your desktop wallpaper, and changes them on your schedule.">
+  <meta name="theme-color" content="#f6efe6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Glimpse — Your Google Photos as your Mac wallpaper">
+  <meta property="og:description" content="A free menu bar app that rotates your Mac wallpaper through photos you pick from Google Photos.">
+  <meta property="og:image" content="/assets/desktop.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Glimpse home">
+        <img src="/assets/logo.png" alt="" width="32" height="32">
+        <span>Glimpse</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#install">Install</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+      <a class="btn btn-small" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">Download</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-copy">
+        <img class="hero-logo" src="/assets/logo.png" alt="Glimpse logo" width="96" height="96">
+        <h1>Your favorite moments,<br>on your desktop.</h1>
+        <p class="lede">Glimpse is a free Mac menu bar app that turns the photos you pick from Google&nbsp;Photos into your wallpaper, and swaps in a new one on your schedule.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            Download for Mac
+          </a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Free · macOS 14 Sonoma or later · Apple silicon &amp; Intel</p>
+      </div>
+
+      <div class="wrap">
+        <figure class="mac" aria-label="Glimpse running on a Mac desktop">
+          <div class="screen">
+            <img class="wallpaper" src="/assets/desktop.jpg" alt="A Mac desktop whose wallpaper is a photo of a dog digging in the sand at the beach" width="2000" height="1247" fetchpriority="high">
+          </div>
+          <img class="menu-shot" src="/assets/menu.png" alt="The Glimpse menu: next change at 12:02, 4 photos selected, Choose Google Photos images, Change every, Pause, Next photo, Start at login, Turn off" width="636" height="544">
+          <div class="stand" aria-hidden="true"></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps, then it just runs.</h2>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>Sign in with Google</h3>
+            <p>Sign in on Google's own page, in your browser. Glimpse only gets read-only access to the photos you pick.</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>Pick your photos</h3>
+            <p>Choose photos in Google's photo picker. Glimpse saves copies on your Mac, so it keeps working offline.</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>Set the pace</h3>
+            <p>Change the wallpaper every minute, every week, or anything in between. Each change shows a new random photo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section class="section section-alt">
+      <div class="wrap split">
+        <div class="split-copy">
+          <p class="eyebrow">Choose photos</p>
+          <h2>Your picks, in one place.</h2>
+          <p>Open <strong>Choose Google Photos images…</strong> from the menu bar to see everything you've picked. Add more from Google Photos, or remove the ones you're done with.</p>
+          <ul class="checks">
+            <li>Lives in the menu bar, with no Dock icon</li>
+            <li>Fills every display and every Space</li>
+            <li>Never repeats the photo already on screen</li>
+            <li>Pause, skip to the next photo, or start at login</li>
+            <li>Turn it off and your old wallpaper comes back</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="/assets/choose-photos.jpg" alt="The Glimpse Choose photos window showing four dog photos and an Add from Google Photos button" width="1472" height="1148" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Privacy highlights -->
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Private by design</p>
+        <h2>Your photos stay on your Mac.</h2>
+        <div class="cards">
+          <div class="card">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            <h3>Nothing leaves your Mac</h3>
+            <p>No servers, no accounts with us. Glimpse talks only to Google, to sign you in and fetch the photos you picked.</p>
+          </div>
+          <div class="card">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/></svg>
+            <h3>Only what you pick</h3>
+            <p>Read-only access to the photos you choose. Glimpse can't see the rest of your library, and never changes it.</p>
+          </div>
+          <div class="card">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <h3>Keychain-protected</h3>
+            <p>Sign-in tokens are encrypted with a key in your macOS Keychain. No analytics, no ads, no tracking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section id="install" class="section section-alt">
+      <div class="wrap narrow">
+        <p class="eyebrow">Install</p>
+        <h2>Get Glimpse.</h2>
+        <p>Glimpse runs on macOS 14 (Sonoma) or later, on Apple silicon and Intel Macs.</p>
+        <div class="cta cta-left">
+          <a class="btn" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">Download .dmg</a>
+          <a class="btn btn-ghost" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.zip">Download .zip</a>
+        </div>
+        <ol class="install-steps">
+          <li>Open <strong>Glimpse-universal.dmg</strong> and drag Glimpse to Applications.</li>
+          <li>Open Glimpse. macOS says it can't check it for malware, because Glimpse isn't notarized by Apple. Click <strong>Done</strong>.</li>
+          <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to Glimpse. Confirm with your password.</li>
+          <li>Glimpse appears in the menu bar. You only need to do this once.</li>
+        </ol>
+        <p class="note">Comfortable with Terminal? Skip steps 2–3 by running <code>xattr -dr com.apple.quarantine /Applications/Glimpse.app</code> once after copying the app. After an update, if macOS asks to let Glimpse use its saved sign-in in your Keychain, choose <strong>Always Allow</strong>.</p>
+      </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section id="privacy" class="section legal">
+      <div class="wrap narrow">
+        <p class="eyebrow">Legal</p>
+        <h2>Privacy Policy</h2>
+        <dl class="meta">
+          <div><dt>Product</dt><dd>Glimpse</dd></div>
+          <div><dt>Publisher</dt><dd>The developer of Glimpse, an independent developer ("we", "us")</dd></div>
+          <div><dt>Contact</dt><dd><a href="mailto:yossi.eynav@gmail.com">yossi.eynav@gmail.com</a></dd></div>
+          <div><dt>Last updated</dt><dd><time datetime="2026-11-01">November 1, 2026</time></dd></div>
+        </dl>
+
+        <h3>Summary</h3>
+        <p>Glimpse shows photos you pick from Google Photos as your Mac's wallpaper. Everything stays on your Mac. We never see your photos, and nothing is sent to us. Glimpse talks only to Google, and only to sign you in and fetch the photos you picked.</p>
+
+        <h3>What Glimpse accesses</h3>
+        <p>When you sign in with Google, Glimpse asks for:</p>
+        <ul>
+          <li><strong>The photos you pick.</strong> You choose them in Google's own photo picker. Glimpse gets read-only access to those photos only.</li>
+          <li><strong>Your Google account email address.</strong> Glimpse shows it in its menu so you know which account is signed in.</li>
+          <li><strong>Sign-in tokens.</strong> Google gives these to Glimpse so it can fetch your picked photos without asking you to sign in every time.</li>
+        </ul>
+        <p>Glimpse cannot see the rest of your Google Photos library. It never uploads, changes, or deletes anything in your library.</p>
+
+        <h3>How Glimpse uses it</h3>
+        <p>Glimpse uses this information only to:</p>
+        <ul>
+          <li>set your picked photos as your wallpaper;</li>
+          <li>keep working when you are offline, using the copies saved on your Mac;</li>
+          <li>show which Google account is signed in.</li>
+        </ul>
+        <p>Glimpse does not use your information for anything else.</p>
+
+        <h3>Where it's stored</h3>
+        <p>Everything is stored <strong>only on your Mac</strong>. We do not run any servers, and nothing is stored with us. On your Mac, Glimpse keeps:</p>
+        <ul>
+          <li>copies of your picked photos, sized for your screen, and small thumbnails;</li>
+          <li>the ID, size, and date of each picked photo, so it knows which photos you chose;</li>
+          <li>your settings, such as how often the wallpaper changes;</li>
+          <li>the wallpaper you had before Glimpse changed it, so it can put it back when you turn Glimpse off;</li>
+          <li>your sign-in tokens, encrypted with a key kept in your macOS Keychain.</li>
+        </ul>
+        <p>Glimpse does not write log files. Messages it prints while running hide your tokens.</p>
+
+        <h3>Who it's shared with</h3>
+        <p>Glimpse sends information <strong>only to Google</strong>, to sign you in and to download the photos you picked. Signing in and picking photos happen on Google's own pages, in your web browser. Glimpse sends nothing to us or to anyone else.</p>
+        <p>We do not sell, rent, or share your information, and we do not use it for advertising. Glimpse has no analytics, no ads, and no tracking.</p>
+
+        <h3>Google API Services User Data Policy</h3>
+        <p>Glimpse's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+        <h3>Keeping and deleting your data</h3>
+        <p>Your data stays on your Mac until you delete it:</p>
+        <ul>
+          <li><strong>Remove a photo</strong> in Glimpse, and its copy and thumbnail are deleted.</li>
+          <li><strong>Sign out</strong>, and Glimpse deletes every copy of your photos, your thumbnails, your photo list, your email address, and your tokens. It also tells Google to cancel its access.</li>
+          <li><strong>Uninstall Glimpse</strong> and delete its folder, <code>~/Library/Application Support/Glimpse/</code>, to remove your settings and everything else it saved.</li>
+        </ul>
+        <p>You can also cancel Glimpse's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+        <h3>Security</h3>
+        <p>Your sign-in tokens are encrypted with a key held in your macOS Keychain. Your photos and other data never leave your Mac, except to come from Google. No system is perfectly secure, so please keep your Mac protected with a password.</p>
+
+        <h3>Children</h3>
+        <p>Glimpse is not meant for children under 13. Google's own age rules apply to Google accounts.</p>
+
+        <h3>Your rights</h3>
+        <p>Depending on where you live, laws such as the GDPR, the UK GDPR, and California privacy law give you rights to see, correct, and delete your personal information, and to object to its use. Because we hold no personal information about you, all of your data is on your Mac and under your control. You can see it in the folders above, and delete it as described in "Keeping and deleting your data". If you have questions, contact us.</p>
+
+        <h3>Changes to this policy</h3>
+        <p>This policy describes the current version of Glimpse. If we change how Glimpse handles your information, we will update this policy and change the "Last updated" date above. We will announce important changes in the app's release notes.</p>
+
+        <h3>Contact</h3>
+        <p>Questions about privacy? Email <a href="mailto:yossi.eynav@gmail.com">yossi.eynav@gmail.com</a>.</p>
+
+        <h3>Not affiliated with Google</h3>
+        <p>Glimpse is not affiliated with, endorsed by, or sponsored by Google. Google Photos is a trademark of Google LLC.</p>
+      </div>
+    </section>
+
+    <!-- Terms of Service -->
+    <section id="terms" class="section legal section-alt">
+      <div class="wrap narrow">
+        <p class="eyebrow">Legal</p>
+        <h2>Terms of Service</h2>
+        <dl class="meta">
+          <div><dt>Product</dt><dd>Glimpse</dd></div>
+          <div><dt>Publisher</dt><dd>The developer of Glimpse, an independent developer ("we", "us")</dd></div>
+          <div><dt>Contact</dt><dd><a href="mailto:yossi.eynav@gmail.com">yossi.eynav@gmail.com</a></dd></div>
+          <div><dt>Last updated</dt><dd><time datetime="2026-11-01">November 1, 2026</time></dd></div>
+        </dl>
+
+        <h3>Agreement</h3>
+        <p>By downloading or using Glimpse, you agree to these terms. If you do not agree, do not use Glimpse.</p>
+
+        <h3>What Glimpse is</h3>
+        <p>Glimpse is a free app for Mac. It shows photos you pick from Google Photos as your wallpaper. It changes the photo at the interval you set.</p>
+
+        <h3>Who can use it</h3>
+        <p>To use Glimpse, you need:</p>
+        <ul>
+          <li>a Mac that Glimpse supports;</li>
+          <li>a Google account in good standing;</li>
+          <li>to follow Google's own terms when you use your Google account;</li>
+          <li>to be old enough to use Google services where you live.</li>
+        </ul>
+
+        <h3>Your responsibilities</h3>
+        <p>You are responsible for the photos you choose to show. Only pick photos you have the right to display. Use Glimpse only for lawful purposes.</p>
+
+        <h3>Google services and macOS</h3>
+        <p>Glimpse depends on Google's services and on macOS. Google or Apple may change or stop these services at any time, and that may stop Glimpse from working. We are not responsible for services run by Google or Apple.</p>
+
+        <h3>License</h3>
+        <p>We give you a personal, non-exclusive, non-transferable license to use Glimpse, which we may revoke. You may not sell or resell Glimpse. You may not use it to get around Google's limits, or to misuse Google's services.</p>
+
+        <h3>Privacy</h3>
+        <p>Our <a href="#privacy">Privacy Policy</a> explains what Glimpse accesses and how it handles your information. In short, everything stays on your Mac, and nothing is sent to us.</p>
+
+        <h3>No warranty</h3>
+        <p>Glimpse is provided "as is" and "as available", without warranties of any kind, whether express or implied. This includes any warranty that Glimpse will work without errors, work without interruption, or meet your needs.</p>
+
+        <h3>Limitation of liability</h3>
+        <p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages, or for any loss of data, that results from your use of Glimpse. Nothing in these terms limits any rights you have under consumer protection laws that cannot be waived.</p>
+
+        <h3>Stopping</h3>
+        <p>You can stop using Glimpse at any time. To stop, sign out in Glimpse and uninstall it. We may stop offering Glimpse, or change it, at any time.</p>
+
+        <h3>Changes to these terms</h3>
+        <p>These terms describe the current version of Glimpse. If we change them, we will update this page and change the "Last updated" date above. If you keep using Glimpse after a change, you accept the new terms.</p>
+
+        <h3>Governing law</h3>
+        <p>These terms are governed by the laws of the State of Israel. Any dispute will be handled by the competent courts of Tel Aviv-Yafo. This does not take away any protection you have under the mandatory consumer laws of the country where you live.</p>
+
+        <h3>Contact</h3>
+        <p>Questions about these terms? Email <a href="mailto:yossi.eynav@gmail.com">yossi.eynav@gmail.com</a>.</p>
+
+        <h3>Not affiliated with Google</h3>
+        <p>Glimpse is not affiliated with, endorsed by, or sponsored by Google. Google Photos is a trademark of Google LLC.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="brand">
+        <img src="/assets/logo.png" alt="" width="24" height="24">
+        <span>Glimpse</span>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="mailto:yossi.eynav@gmail.com">Contact</a>
+      </nav>
+      <p class="small">Glimpse is not affiliated with Google. Google Photos is a trademark of Google LLC.</p>
+      <p class="credits"><span>Credits</span> Logo: <a href="https://www.flaticon.com/free-icons/image-comics" title="Image Comics icons">Image Comics icons created by Design Circle - Flaticon</a></p>
+    </div>
+  </footer>
+</body>
+</html>
