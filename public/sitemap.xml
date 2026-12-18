@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://glimpse-macos-app.dev/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://glimpse-macos-app.dev/assets/desktop.jpg</image:loc></image:image>
     <image:image><image:loc>https://glimpse-macos-app.dev/assets/menu.png</image:loc></image:image>
@@ -10,12 +10,12 @@
   </url>
   <url>
     <loc>https://glimpse-macos-app.dev/privacy</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://glimpse-macos-app.dev/terms</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>

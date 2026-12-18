@@ -7,12 +7,12 @@ Glimpse is made by an independent developer and is not affiliated with Google. G
 ## Key facts
 
 - Platform: macOS 14 Sonoma or later, Apple silicon and Intel (universal build)
-- Price: free, with no ads, analytics or tracking
+- Price: free, with no ads
 - Type: menu bar app (no Dock icon)
 - What it does: sets photos you pick from Google Photos as your macOS desktop wallpaper, on every display and every Space
 - Rotation: changes the wallpaper automatically at an interval from 1 minute to 7 days; each change shows a random photo, never the one already on screen; pause, next photo and start at login are in the menu
 - Offline: picked photos are saved on the Mac, so rotation works without internet
-- Privacy: read-only access to the photos you pick only; it cannot see the rest of the library and never uploads, changes or deletes anything; no servers; sign-in tokens are encrypted with a key in the macOS Keychain
+- Privacy: read-only access to the photos you pick only; it cannot see the rest of the library and never uploads, changes or deletes anything; sends anonymous usage events to Aptabase (EU), never photos or Google account details; sign-in tokens are encrypted with a key in the macOS Keychain
 - Turning it off restores your previous wallpaper
 - Limitation: Google only lets third-party apps read photos picked in Google's picker, so photos added to an album later must be picked again
 
