@@ -1,3 +1,8 @@
 .DS_Store
 .wrangler/
 node_modules/
+# Original photos: large, and may contain location data. Cleaned copies are in public/assets/wallpapers.
+/images/*.heic
+/images/*.HEIC
+/images/*.JPG
+/images/*.jpg

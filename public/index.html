@@ -26,6 +26,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="text/plain" title="LLM-readable summary" href="/llms.txt">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/hero.js" defer></script>
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -176,9 +177,60 @@
       <div class="wrap">
         <figure class="mac" aria-label="Glimpse running on a Mac desktop">
           <div class="screen">
-            <img class="wallpaper" src="/assets/desktop.jpg" alt="A macOS desktop wallpaper set from Google Photos by Glimpse: a dog digging in the sand at the beach" width="2000" height="1247" fetchpriority="high">
+            <!-- Wallpapers: hero.js shows the next one every data-seconds. Add photos as
+                 <img class="wallpaper" data-src="/assets/wallpapers/NAME.jpg" alt="…" width="1800" height="1122">;
+                 data-src keeps them from loading until they're needed. -->
+            <div class="wallpapers" data-seconds="5">
+              <img class="wallpaper is-shown" src="/assets/desktop.jpg" alt="A macOS desktop wallpaper set from Google Photos by Glimpse: a dog digging in the sand at the beach" width="2000" height="1247" fetchpriority="high">
+              <img class="wallpaper" data-src="/assets/wallpapers/sea-cliff.jpg" alt="Mac wallpaper from Google Photos: a dog on a cliff above the sea" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/wildflowers.jpg" alt="Mac wallpaper from Google Photos: a dog among rocks and purple wildflowers" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/pebble-beach.jpg" alt="Mac wallpaper from Google Photos: a dog on a pebble beach under a blue sky" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/rocky-hill.jpg" alt="Mac wallpaper from Google Photos: a dog on a rocky hillside" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/shallow-water.jpg" alt="Mac wallpaper from Google Photos: two dogs standing in shallow sea water" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/riverside.jpg" alt="Mac wallpaper from Google Photos: two dogs on a river bank" width="1800" height="1122">
+              <img class="wallpaper" data-src="/assets/wallpapers/living-room.jpg" alt="Mac wallpaper from Google Photos: a dog lying on a wooden floor" width="1800" height="1122">
+            </div>
+            <div class="menubar" aria-hidden="true">
+              <b>Finder</b><span>File</span><span>Edit</span><span>View</span><span>Go</span><span>Window</span><span>Help</span>
+              <span class="menubar-tray"><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 3h14a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 17 14h-5.5v2H14v1.5H6V16h2.5v-2H3a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 3 3zm.8 8.7h12.4l-3.7-5-2.7 3.3L7.9 8z" fill="currentColor"/></svg></span>
+              <svg class="menubar-icon" viewBox="0 0 28 16"><rect x="1" y="2" width="22" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3.5" y="4.5" width="13" height="7" rx="1.5" fill="currentColor"/><path d="M25 6v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <svg class="menubar-icon" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c5-5 13-5 18 0M5.5 9.5c3-3 8-3 11 0"/><circle cx="11" cy="13" r="1" fill="currentColor"/></svg>
+              <span>Sat 19 Dec&ensp;12:01</span>
+            </div>
+            <div class="files" aria-hidden="true">
+              <span class="file"><svg viewBox="0 0 48 40"><path d="M3 8a4 4 0 0 1 4-4h11l5 5h18a4 4 0 0 1 4 4v3H3z" fill="#3fa0ea"/><rect x="3" y="12" width="42" height="25" rx="4" fill="#6cc3fb"/></svg><b>Trips</b></span>
+              <span class="file"><svg viewBox="0 0 48 40"><path d="M3 8a4 4 0 0 1 4-4h11l5 5h18a4 4 0 0 1 4 4v3H3z" fill="#3fa0ea"/><rect x="3" y="12" width="42" height="25" rx="4" fill="#6cc3fb"/></svg><b>Family</b></span>
+              <span class="file"><svg viewBox="0 0 48 40"><path d="M12 2h17l8 8v26a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="#fff"/><path d="M29 2l8 8h-8z" fill="#cfd4de"/><path d="M15 15h17M15 20h17" stroke="#c3c8d2" stroke-width="2"/><rect x="14" y="26" width="19" height="8" rx="2" fill="#e0453a"/><text x="23.5" y="32.3" font-size="6.5" font-weight="700" text-anchor="middle" fill="#fff" font-family="sans-serif">PDF</text></svg><b>Budget.pdf</b></span>
+              <span class="file"><svg viewBox="0 0 48 40"><path d="M12 2h17l8 8v26a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="#fff"/><path d="M29 2l8 8h-8z" fill="#cfd4de"/><path d="M15 15h17M15 20h17" stroke="#c3c8d2" stroke-width="2"/><rect x="14" y="26" width="19" height="8" rx="2" fill="#6e6ece"/><text x="23.5" y="32.3" font-size="6.5" font-weight="700" text-anchor="middle" fill="#fff" font-family="sans-serif">TXT</text></svg><b>Ideas.txt</b></span>
+              <span class="file"><img src="/assets/thumb-beach.jpg" alt="" width="160" height="160"><b>beach.jpg</b></span>
+            </div>
+            <div class="tray-menu">
+              <span class="dim">Next change at 12:02</span>
+              <span class="dim">8 photos selected</span>
+              <hr>
+              <span>Choose Google Photos images…</span>
+              <span class="has-sub">Change every</span>
+              <button type="button" data-hero="pause" disabled>Pause</button>
+              <button type="button" data-hero="next" disabled>Next photo</button>
+              <hr>
+              <span class="is-checked">Start at login</span>
+              <hr>
+              <span>Turn off</span>
+            </div>
+            <div class="dock" aria-hidden="true">
+                <span class="app" style="--app:linear-gradient(#6cc6ff,#1f7cf0)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5a1.5 1.5 0 0 1 1.5-1.5h4l2 2h8a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5z" fill="#fff" fill-opacity=".3"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#5ee0d0,#128a9c)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 2.5 3 13.5 0 16M12 4c-3 2.5-3 13.5 0 16"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#7fb2ff,#3a5bea)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6.5" width="16" height="11" rx="1.8"/><path d="m4.5 8 7.5 5.5L19.5 8"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#8ff08a,#27b34a)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5c4.7 0 8 2.8 8 6.4s-3.3 6.4-8 6.4c-.9 0-1.8-.1-2.6-.3L5.5 19l.9-2.9C4.9 14.9 4 13.3 4 11.4 4 7.8 7.3 5 12 5z" fill="#fff"/></svg></span>
+                <span class="app app-cal"><b>SAT</b><i>19</i></span>
+                <span class="app" style="--app:linear-gradient(#ffd75e 0 28%,#fffdf5 28%)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11.5h10M7 14.5h10M7 17.5h6" stroke="#b9b09a"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#ff7a9c,#e8304f)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16.5V7l8-1.5V15"/><circle cx="8" cy="16.5" r="2" fill="#fff"/><circle cx="16" cy="15" r="2" fill="#fff"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#4a4d57,#17181d)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 8.5 3.5 3.5L6 15.5M12 16h6"/></svg></span>
+                <span class="app" style="--app:linear-gradient(#b9bec9,#6d7380)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.5" stroke-width="3" stroke-dasharray="2.8 2.3" stroke-linecap="butt"/></svg></span>
+                <span class="dock-line"></span>
+                <span class="app" style="--app:linear-gradient(#ffffffd9,#dfe4ecb3)"><svg viewBox="0 0 24 24" fill="none" stroke="#6d7380" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7.5h13M10 7V5.5h4V7M7 7.5l.8 11h8.4l.8-11M10.5 10.5v5M13.5 10.5v5"/></svg></span>
+            </div>
           </div>
-          <img class="menu-shot" src="/assets/menu.png" alt="The Glimpse menu bar menu on macOS: next change at 12:02, 4 photos selected, Choose Google Photos images, Change every, Pause, Next photo, Start at login, Turn off" width="636" height="544">
           <div class="stand" aria-hidden="true"></div>
         </figure>
       </div>
