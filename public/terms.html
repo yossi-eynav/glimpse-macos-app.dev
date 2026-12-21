@@ -8,6 +8,19 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NKFMDDP9');</script>
   <!-- End Google Tag Manager -->
+  <script>
+    // Sends a "download_click" event to Google Tag Manager for every Download button.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="/releases/latest/download/"]');
+      if (!a) return;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'download_click',
+        download_location: a.dataset.downloadLocation || 'other',
+        file_name: a.pathname.split('/').pop()
+      });
+    });
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terms of Service — Glimpse</title>
@@ -32,7 +45,7 @@
       <nav aria-label="Sections">
         <a href="/">Home</a>
       </nav>
-      <a class="btn btn-small" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg">Download</a>
+      <a class="btn btn-small" href="https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg" data-download-location="header">Download</a>
     </div>
   </header>
 
