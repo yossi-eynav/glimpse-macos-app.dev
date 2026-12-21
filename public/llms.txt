@@ -6,7 +6,7 @@ Glimpse is made by an independent developer and is not affiliated with Google. G
 
 ## Key facts
 
-- Platform: macOS 14 Sonoma or later, Apple silicon and Intel (universal build)
+- Platform: macOS 14 Sonoma or later, Macs with Apple silicon only (not Intel)
 - Price: free, with no ads
 - Type: menu bar app (no Dock icon)
 - What it does: sets photos you pick from Google Photos as your macOS desktop wallpaper, on every display and every Space
@@ -18,7 +18,7 @@ Glimpse is made by an independent developer and is not affiliated with Google. G
 
 ## How to use it
 
-1. Download Glimpse-universal.dmg and drag Glimpse to Applications.
+1. Download Glimpse.dmg and drag Glimpse to Applications.
 2. Open Glimpse and confirm that you want to open it. The app is signed and notarized by Apple.
 3. Click the Glimpse icon in the menu bar and choose Sign in with Google.
 4. Choose "Choose Google Photos images…" → Add from Google Photos, and pick photos.
@@ -27,7 +27,7 @@ Glimpse is made by an independent developer and is not affiliated with Google. G
 ## Links
 
 - [Website](https://glimpse-macos-app.dev/): overview, screenshots, install steps and FAQ
-- [Download (.dmg)](https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse-universal.dmg): latest universal build
+- [Download (.dmg)](https://github.com/yossi-eynav/glimpse/releases/latest/download/Glimpse.dmg): latest build
 - [Releases](https://github.com/yossi-eynav/glimpse/releases/latest)
 - [Privacy Policy](https://glimpse-macos-app.dev/privacy)
 - [Terms of Service](https://glimpse-macos-app.dev/terms)
